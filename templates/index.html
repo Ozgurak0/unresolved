@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="hero">
+ <div class="wrap hero-content"><span class="eyebrow"><span></span> BİLİNMEYENİN PEŞİNDE</span><h1>Her sorunun<br>bir cevabı <em>yoktur.</em></h1>
+ <p>Tarihin karanlık sayfalarından evrenin derinliklerine, insanlığın henüz çözemediği gizemleri keşfet. Meraklı zihinler için kaynaklı bir dijital arşiv.</p>
+ <a class="button gold" href="/icerikler">Gizemleri keşfet <span aria-hidden="true">↗</span></a>
+ <div class="hero-stats"><div><strong id="total-count">—</strong><small>Arşivdeki gizem</small></div><div><strong id="category-count">—</strong><small>Keşif kategorisi</small></div><div><strong>∞</strong><small>Cevapsız soru</small></div></div>
+ </div>
+ <div class="hero-caption">Temsili görsel · Yapay zekâ ile üretildi</div>
+</section>
+<section class="wrap section"><div class="section-top"><div><span class="eyebrow">ARŞİVDEN SEÇKİ</span><h2>Öne çıkan gizemler</h2></div><a class="text-link" href="/icerikler">Tüm arşivi görüntüle ↗</a></div>
+ <p id="home-status" role="status">Gizemler yükleniyor…</p><div id="featured-grid" class="cards"></div>
+</section>
+<section class="wrap section"><div class="about-strip"><div><span class="eyebrow">ARAŞTIRMA YAKLAŞIMIMIZ</span><h2>Merak, kanıtla başlar.</h2><p>Gerçek bilgiler ile hipotezleri ayırıyor, açık kaynaklara dayanarak bilinmeyeni inceliyoruz.</p></div><a class="button outline" href="/hakkinda">Hakkımızda ↗</a></div></section>
+{% endblock %}

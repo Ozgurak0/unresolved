@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block title %}Gizem Ekle{% endblock %}
+{% block content %}
+<section class="wrap section form-page"><div class="form-intro"><span class="eyebrow">ARŞİVE KATKI</span><h1>Yeni bir gizem<span class="gold-text">.</span></h1><p>Merak uyandıran bir konuyu arşive ekle. Gerçekleri ve olası açıklamaları ayırarak, mümkünse güvenilir kaynak göster.</p><a class="text-link" href="/icerikler">← Arşive dön</a></div>
+ <form id="add-form" class="form-panel" novalidate>
+ <div class="field"><label for="baslik">Başlık *</label><input id="baslik" name="baslik" maxlength="100" required placeholder="Gizemin adı"></div>
+ <div class="field"><label for="aciklama">Kısa açıklama *</label><textarea id="aciklama" name="aciklama" rows="3" maxlength="500" required placeholder="Gizemin kısa özeti"></textarea></div>
+ <div class="form-two"><div class="field"><label for="bilgi">Kategori *</label><select id="bilgi" name="bilgi" required><option value="">Seçiniz</option><option>Tarih ve arkeoloji</option><option>Uzay</option><option>Bilim</option><option>Şifreler ve belgeler</option><option>Doğa</option><option>Diğer</option></select></div>
+ <div class="field"><label for="durum">Durum</label><select id="durum" name="durum"><option>Araştırılıyor</option><option>Çözülememiş</option><option>Kısmen açıklanmış</option><option>Efsane</option></select></div></div>
+ <div class="field"><label for="detay">Bilinenler ve açık sorular</label><textarea id="detay" name="detay" rows="5" maxlength="3000" placeholder="Bilinen gerçekler, henüz doğrulanmamış teoriler…"></textarea></div>
+ <div class="field"><label for="kaynak">Kaynak bağlantısı</label><input id="kaynak" name="kaynak" type="url" maxlength="500" placeholder="https://…"></div>
+ <p id="form-message" role="status" aria-live="polite"></p><button class="button gold" type="submit">Gizemi kaydet ↗</button><a id="saved-link" class="text-link" hidden>Kaydedilen gizemi görüntüle ↗</a>
+ </form>
+</section>
+{% endblock %}

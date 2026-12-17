@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>{% block title %}UNRESOLVED{% endblock %} | Gizem Arşivi</title>
+ <link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+ <script src="{{ url_for('static',filename='script.js') }}" defer></script>
+</head>
+<body data-page="{{ active }}">
+ <a class="skip-link" href="#main">İçeriğe geç</a>
+ <header class="header"><div class="wrap nav">
+   <a class="brand" href="/" aria-label="UNRESOLVED Ana Sayfa"><span class="brand-mark" aria-hidden="true">✧</span><span>UNRESOLVED<small>GİZEM ARŞİVİ</small></span></a>
+   <nav aria-label="Ana menü">
+   {% for endpoint,label in [('index','Ana Sayfa'),('icerikler','İçerikler'),('ekle','Ekle'),('hakkinda','Hakkında')] %}
+   <a href="{{ url_for(endpoint) }}" {% if active==endpoint %}aria-current="page"{% endif %}>{{ label }}</a>
+   {% endfor %}
+   </nav>
+ </div></header>
+ <main id="main">{% block content %}{% endblock %}</main>
+ <footer><div class="wrap footer-inner"><a class="brand" href="/"><span class="brand-mark">✧</span><span>UNRESOLVED</span></a><p>Merak et. Araştır. Sorgula.</p><p>BPR201 · Özgür Ak · 2026</p></div></footer>
+</body>
+</html>
