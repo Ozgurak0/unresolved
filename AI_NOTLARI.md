@@ -1,0 +1,31 @@
+# Yapay zekâ kullanım notları
+Tarih: 17.12.2026 · Araç: ChatGPT
+Aşağıdaki kullanıcı mesajları konuşmada gerçekten gönderilmiştir; yazımları korunmuştur. Alınan yanıtlara ilişkin kararlar geliştirme sırasında gözlenen uygulama kararlarıdır; öğrenci kendi değerlendirmesini ve kod açıklamalarını kontrol edip kendi sözleriyle tamamlamalıdır.
+
+| Amaç | Tam prompt | Yanıt özeti | Karar ve gerekçe |
+|---|---|---|---|
+| Proje planı | benim final ödevim bu önce bi sağlam proje bulalım sonra bu rubriğe uygun github da oluşturayım | Proje fikirleri ve rubrik kontrolü | Plan kabul; konu henüz seçilmedi. |
+| Yaratıcı konu | ya tanıtım olmak zorunda değil sence ileriye dönük böyle çok güzel olucak yaratıcı proje fikri nedir | Gerçek bir platforma dönüşebilecek fikirler | İlk öneriler beğenilmedi, yeni alternatifler arandı. |
+| Görsel yaklaşım | resimli öner | Görsel konseptlerle alternatifler sunuldu | Görsel anlatım kabul edildi. |
+| Web odağı | ama uygulamadan ziyade veb sitesi olucak unutma | Web sitesi odaklı içerik siteleri, Unsolved önerisi | Web sitesi formatı ve dinamik arşiv kabul edildi. |
+| Konu seçimi | bu çözülmemiş gizemler bi hoşuma gitti | UNRESOLVED konsepti, kategoriler ve kaynaklı içerik | Gizem arşivi seçildi. |
+| Uygulama | sana şimdi ben github hesabımı bağlayımı bana yeni depo aç ve ayarları düzenle daha sonra bu veb sitemi attığın resimlerle profesyonel şekilde ayarla | GitHub bağlantısı ve profesyonel Flask/SQLite sitesi | Uygulama geliştirildi; görsel örnekler yerine özgün temsili görseller üretildi. |
+
+## Görsel üretim (ChatGPT ImageGen)
+- Hero: Use case: stylized-concept. Website hero image for UNRESOLVED, a Turkish editorial archive of historical and scientific mysteries. Wide cinematic landscape, monumental weathered ancient stone doorway and ruins on a misty rocky plateau at dusk, immense starry night sky with faint Milky Way, a tiny warm golden shaft of light from the doorway. Photorealistic cinematic editorial photography, deep charcoal, desaturated midnight blue, muted antique gold. Strong subject on right side, left side mostly dark open negative space for overlay. No words, text, lettering, watermark or graphics. This is an invented atmospheric illustration, not a real location.
+- Book: Historical-scene editorial website illustration, horizontal photograph-like composition, close-up of an open mysterious aged medieval codex with invented unreadable script and botanical drawings, museum archive table lit by a single warm amber light, worn parchment and dark background, realistic material texture, rich antique gold and charcoal. Not an exact reconstruction of the Voynich manuscript; no readable title, no watermark.
+- Space: Stylized-concept, horizontal cinematic editorial web image, radio telescope dish silhouette in remote dark desert, deep blue star-filled night sky and delicate Milky Way, subtle antique gold dusk rim light, photographic realism. No text or watermark. Representative illustration for articles about astronomy, not a photograph of a specific observatory.
+
+## Kod açıklaması için çalışma taslağı (öğrenci doğrulayacak)
+Dosya: static/script.js
+
+```js
+search.addEventListener('input', render);
+```
+Kullanıcı arama kutusunda her değişiklik yaptığında render fonksiyonu çalışır. API tekrar çağrılmaz; önceden yüklenen liste yeniden çizilir.
+
+```js
+normalize(record.baslik).includes(normalize(query)) &&
+(!category || record.bilgi === category)
+```
+Başlığı ve kullanıcı girişini kenar boşluklarından arındırıp Türkçe küçük harfe çevirir, başlığın aranan metni içerip içermediğini sınar. İsteğe bağlı kategoriyle de eşleşmesi gerekir. Arama açıklamada yapılmaz.

@@ -1,0 +1,7 @@
+{
+ "name": "UNRESOLVED Python",
+ "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+ "postCreateCommand": "pip install -r requirements.txt && python seed.py",
+ "forwardPorts": [5000],
+ "portsAttributes": {"5000": {"label": "UNRESOLVED", "onAutoForward": "openPreview"}}
+}
