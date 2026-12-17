@@ -17,7 +17,7 @@ python app.py
 ```
 Tarayıcıda http://localhost:5000 adresini açın. Codespaces'te 5000 numaralı portu açın. GitHub Pages statik olduğu için Flask/SQLite sunucusunu tek başına çalıştıramaz.
 
-SQLite dosyası repoya eklenmez. `seed.py` ilk kurulumda `data/site.db` oluşturur, boşsa `data/seed.json` içindeki 8 örneği ekler; normal tekrar çalıştırma kayıtları silmez. Uygulama başlarken de otomatik hazırlanır.
+SQLite dosyası repoya eklenmez. `seed.py` ilk kurulumda `data/site.db` oluşturur, `data/seed.json` içindeki 12 başlangıç kaydını ekler; eski sürümlerde eksik örnekleri tamamlar ve kullanıcı kayıtlarını silmez. Uygulama başlarken de otomatik hazırlanır.
 
 ## Mimari
 - `app.py`: Flask sayfa rotaları ve JSON API; parametrik SQL sorguları.
@@ -49,13 +49,13 @@ SQLite dosyası repoya eklenmez. `seed.py` ilk kurulumda `data/site.db` oluştur
 Arama sayfası tüm kayıtları açılışta bir kez GET ile alır, yazarken sadece başlıkta Türkçe küçük harf dönüşümü, noktalı/noktasız i eşitlemesi ve trim ile filtreler. Kategori seçeneği ayrı bir ek filtredir.
 
 ## Test
-`pip install playwright`, ardından `playwright install chromium` ve `python tests/test_browser.py`. Yerel Chromium varsa `CHROMIUM_PATH` ortam değişkeni verilebilir. Testler geçici bir SQLite veritabanı kullanır; gerçek verileri değiştirmez.
+`pip install playwright pillow`, ardından `playwright install chromium` ve `python tests/test_browser.py`. Yerel Chromium varsa `CHROMIUM_PATH` ortam değişkeni verilebilir. Testler geçici bir SQLite veritabanı kullanır; gerçek verileri değiştirmez.
 
 ## Kaynaklar ve görseller
-Her başlangıç kaydı kendi kaynak bağlantısını taşır. Yale Beinecke Library, NASA Science, SETI Institute, English Heritage, Sapienza Üniversitesi kurumsal arşivi ve Induscript araştırma sayfası incelenmiştir. Metinler Türkçe özgün özetlerdir. Görseller ChatGPT ImageGen ile oluşturulmuş temsili görsellerdir; belgesel fotoğraf veya kanıt değildir. Formla eklenen içerikler bağımsız doğrulama gerektirir.
+Her başlangıç kaydı kendi kaynak bağlantısını taşır. Yale Beinecke Library, NASA Science, SETI Institute, English Heritage, Sapienza Üniversitesi kurumsal arşivi ve Induscript araştırma sayfası, NOAA, Heraklion Arkeoloji Müzesi, UCL ve bilimsel dergiler incelenmiştir. Metinler Türkçe özgün özetlerdir. Görseller ChatGPT ImageGen ile oluşturulmuş temsili görsellerdir; belgesel fotoğraf veya kanıt değildir. Formla eklenen içerikler bağımsız doğrulama gerektirir.
 
 ## Sınırlamalar
 Öğrenci projesi olarak giriş/üyelik ve moderasyon içermez; internete açık gerçek bir hizmete dönüştürmeden önce yetkilendirme, spam koruması, kaynak editörlüğü ve dağıtım güvenliği eklenmelidir. Flask geliştirme sunucusu üretim amaçlı değildir.
 
 ### Gizem detayları
-Her başlangıç kaydı kendi özetini, bilinenleri ve cevapsız soruları içerir. Kaynak bağlantısı açıklamalardan sonra yer alır. Özetler SQLite'tan API ile yüklenir. Eski başlangıç kayıtları ilk açılışta `data/legacy_details.json` ile güvenli biçimde güncellenir; kullanıcı eklemeleri ve değiştirilmiş metinler korunur. Rongorongo için kaynak: https://www.nature.com/articles/s41598-024-53063-7
+Her başlangıç kaydı 264–333 kelimelik, beş paragraflı Türkçe inceleme; olayın ortaya çıkışı, araştırmalar, olası açıklamalar ve açık sorular içerir. Ana sayfada kategori kartları, rastgele gizem ve son eklenenler bulunur. Detaylarda tahmini okuma süresi ve üç ilgili gizem önerilir. Kaynak bağlantısı açıklamalardan sonra yer alır. Özetler SQLite'tan API ile yüklenir. Eski başlangıç kayıtları ilk açılışta `data/legacy_details.json` ile güvenli biçimde güncellenir; kullanıcı eklemeleri ve değiştirilmiş metinler korunur. Rongorongo için kaynak: https://www.nature.com/articles/s41598-024-53063-7

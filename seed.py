@@ -18,10 +18,16 @@ def initialize(db_path=DB):
             # Only update unedited original seed records: preserve user-added and edited records.
             legacy = json.loads((ROOT / 'data' / 'legacy_details.json').read_text(encoding='utf-8'))
             for title, _, _, _, detail, source, _ in records:
-                previous = legacy.get(title)
-                if previous:
+                previous = legacy.get(title, [])
+                if isinstance(previous, dict):
+                    previous = [previous]
+                for prior in previous:
                     conn.execute('UPDATE icerik SET detay=?, kaynak=? WHERE baslik=? AND detay=? AND kaynak=?',
-                                 (detail, source, title, previous['detay'], previous['kaynak']))
+                                 (detail, source, title, prior['detay'], prior['kaynak']))
+            # Add newly introduced archive records, without overwriting any user record.
+            titles = {row[0] for row in conn.execute('SELECT baslik FROM icerik')}
+            missing = [record for record in records if record[0] not in titles]
+            conn.executemany('INSERT INTO icerik (baslik,aciklama,bilgi,durum,detay,kaynak,gorsel) VALUES (?,?,?,?,?,?,?)', missing)
 
 if __name__ == '__main__':
     initialize()

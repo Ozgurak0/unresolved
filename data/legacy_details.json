@@ -1,34 +1,82 @@
 {
-  "Voynich El Yazması": {
-    "detay": "Yale Üniversitesi koleksiyonunda korunan el yazmasının yazarı ve metninin anlamı bilinmiyor. Bitkiler, gök olayları ve çeşitli figürler resmedilmiş. Metnin şifreli bir dil mi, başka bir gösterim mi olduğu kesinleşmedi.",
-    "kaynak": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
-  },
-  "Wow! Sinyali": {
-    "detay": "1977'de kaydedilen dar bantlı radyo sinyali sonraki gözlemlerde tekrar doğrulanmadı. Kaynağı bilinmiyor; dünya dışı yaşamın kanıtı olarak yorumlanamaz. Doğal etkenler ve insan kaynaklı parazit olasılıkları araştırılıyor.",
-    "kaynak": "https://www.seti.org/research/seti-101/the-wow-signal"
-  },
-  "Karanlık Madde": {
-    "detay": "Galaksilerin hareketleri ve kütleçekimsel merceklenme gözlemleri görünür maddeden fazlasının bulunduğuna işaret ediyor. Karanlık maddenin hangi parçacıklardan oluştuğu henüz bilinmiyor.",
-    "kaynak": "https://science.nasa.gov/dark-matter/"
-  },
-  "Roma Dodekahedronları": {
-    "detay": "Bakır alaşımından üretilen bu nesnelerin her yüzünde delikler ve köşelerinde çıkıntılar vardır. Ölçüm aleti veya başka amaçlarla kullanılmış olabilecekleri düşünülse de buluntular kesin bir işlev ortaya koymuyor.",
-    "kaynak": "https://www.english-heritage.org.uk/visit/places/corbridge-roman-town-hadrians-wall/dodecahedron-exhibition/"
-  },
-  "Karanlık Enerji": {
-    "detay": "Gökbilimsel gözlemler evrenin genişlemesinin hızlandığını gösteriyor. Karanlık enerji bu hızlanmayı açıklamak için kullanılan kavramdır. Fiziksel doğasının ne olduğu ve zamanla nasıl değiştiği araştırılıyor.",
-    "kaynak": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/expand-our-knowledge-of-dark-energy/"
-  },
-  "Rongorongo Yazısı": {
-    "detay": "Rapa Nui'den kalan tabletlerde tekrarlanan oyma işaretler bulunuyor. İşaretlerin bir dili tam olarak temsil edip etmediği ve okunuşları araştırılıyor; genel kabul görmüş bir çözüm bulunmuyor.",
-    "kaynak": "https://iris.uniroma1.it/handle/11573/1696647"
-  },
-  "İndus Yazısı": {
-    "detay": "Arkeolojik mühürlerde bulunan kısa dizilerin hangi dili veya gösterim sistemini temsil ettiği kesin değil. İki dilli bir çözüm anahtarı bulunmadığından yorumları doğrulamak zor.",
-    "kaynak": "https://induscript.com/learn/indus-script"
-  },
-  "Fermi Paradoksu": {
-    "detay": "Gökbilimciler Güneş Sistemi dışında çok sayıda gezegen keşfetmiş olsa da Dünya dışı yaşam henüz doğrulanmadı. Fermi paradoksu, olası yaşamın yaygınlığı ile gözlemsel kanıt eksikliği arasındaki düşünsel soruyu ifade eder.",
-    "kaynak": "https://science.nasa.gov/exoplanets/search-for-life/"
-  }
+  "Voynich El Yazması": [
+    {
+      "detay": "Yale Üniversitesi koleksiyonunda korunan el yazmasının yazarı ve metninin anlamı bilinmiyor. Bitkiler, gök olayları ve çeşitli figürler resmedilmiş. Metnin şifreli bir dil mi, başka bir gösterim mi olduğu kesinleşmedi.",
+      "kaynak": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
+    },
+    {
+      "detay": "Voynich El Yazması, tanınmayan işaretlerle yazılmış ve resimlerle dolu, Avrupa kökenli esrarengiz bir kitaptır. Bugün Yale Üniversitesi'nin Beinecke Kütüphanesi'nde korunur. 1912 yılında nadir kitap satıcısı Wilfrid Voynich'in koleksiyonuna girmesiyle yeniden araştırmacıların gündemine taşınmıştır. Kitabı farklı kılan, sayfalarının dolu olmasına rağmen metnin ne söylediğinin güvenilir biçimde okunamamasıdır.\n\nSayfalarda bitki çizimleri, gökyüzüne ilişkin şemalar, suyla bağlantılı sahneler ve ilaç hazırlamayı çağrıştıran resimler bulunur. Bu çeşitlilik, kitabın doğa veya tıp bilgileri içeren bir eser olabileceği düşüncesini doğurmuştur. Ancak çizimler tek başına metnin konusunu kanıtlamaz.\n\nŞifrelenmiş bir dil, bilinmeyen bir yazı sistemi veya farklı bir gösterim biçimi olabileceği tartışılıyor. Kitabın yazarı kimdi ve bu işaretler nasıl okunmalı? Bugüne kadar genel kabul gören bir çözüm ortaya konmadığı için bu sorular açık kalıyor.",
+      "kaynak": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
+    }
+  ],
+  "Wow! Sinyali": [
+    {
+      "detay": "1977'de kaydedilen dar bantlı radyo sinyali sonraki gözlemlerde tekrar doğrulanmadı. Kaynağı bilinmiyor; dünya dışı yaşamın kanıtı olarak yorumlanamaz. Doğal etkenler ve insan kaynaklı parazit olasılıkları araştırılıyor.",
+      "kaynak": "https://www.seti.org/research/seti-101/the-wow-signal"
+    },
+    {
+      "detay": "1977 yılında ABD'nin Ohio eyaletindeki bir radyo gözlemevi, gökyüzünü tararken alışılmadık derecede güçlü ve dar bantlı bir radyo sinyali kaydetti. Sinyalin sıra dışı görünümü, inceleyen araştırmacının çıktıya 'Wow!' notunu düşmesine neden oldu. Bugün bu kayıt, dünya dışı zekâ arayışının en çok konuşulan olaylarından biri.\n\nSinyalin güçlenip zayıflaması, teleskobun gökyüzündeki bir bölgeyi tarama biçimiyle uyumluydu. Bu özellik dikkat çekmesine rağmen aynı sinyal takip gözlemlerinde yeniden tespit edilemedi. Tek bir kayıt, kaynağın kesin olarak tanımlanmasına yetmiyor.\n\nDoğal gök olayları, insan yapımı radyo paraziti ve başka olasılıklar inceleniyor. Sinyalin bir uygarlıktan gelen mesaj olduğu kanıtlanmış değil. Gizemi çözmek için benzer bir sinyalin yeniden gözlenmesi veya mevcut verilerle doğrulanabilir bir açıklama geliştirilmesi gerekiyor.",
+      "kaynak": "https://www.seti.org/research/seti-101/the-wow-signal"
+    }
+  ],
+  "Karanlık Madde": [
+    {
+      "detay": "Galaksilerin hareketleri ve kütleçekimsel merceklenme gözlemleri görünür maddeden fazlasının bulunduğuna işaret ediyor. Karanlık maddenin hangi parçacıklardan oluştuğu henüz bilinmiyor.",
+      "kaynak": "https://science.nasa.gov/dark-matter/"
+    },
+    {
+      "detay": "Karanlık madde, evrendeki görünmeyen kütleyi açıklamak için geliştirilen bilimsel bir kavramdır. Astronomlar bazı galaksilerdeki yıldızların hareketini incelediklerinde, yalnızca görebildikleri yıldız ve gazların kütleçekimiyle bu hareketi açıklamakta zorlandı. Görünür maddenin dışında başka bir kütle bileşeni olması gerektiği düşüncesi böyle güç kazandı.\n\nGalaksi kümelerinin çevresindeki ışığın bükülmesi de karanlık madde araştırmalarında önemli bir yöntemdir. Kütleçekimsel merceklenme sayesinde gökbilimciler, doğrudan ışık yaymayan kütlenin dağılımını inceleyebilir. Birçok farklı gözlem, görünmeyen kütlenin etkisini destekliyor.\n\nBilim insanları karanlık maddenin hangi parçacıklardan oluştuğunu ve sıradan maddeyle nasıl etkileştiğini hâlâ araştırıyor. Gizem, görünmeyen kütlenin etkilerinden çok onun gerçek fiziksel kimliğinde yatıyor.",
+      "kaynak": "https://science.nasa.gov/dark-matter/"
+    }
+  ],
+  "Roma Dodekahedronları": [
+    {
+      "detay": "Bakır alaşımından üretilen bu nesnelerin her yüzünde delikler ve köşelerinde çıkıntılar vardır. Ölçüm aleti veya başka amaçlarla kullanılmış olabilecekleri düşünülse de buluntular kesin bir işlev ortaya koymuyor.",
+      "kaynak": "https://www.english-heritage.org.uk/visit/places/corbridge-roman-town-hadrians-wall/dodecahedron-exhibition/"
+    },
+    {
+      "detay": "Roma döneminden kalan dodekahedronlar, içi boş ve on iki yüzlü metal nesnelerdir. Her yüzünde dairesel bir açıklık, köşelerinde ise küçük çıkıntılar bulunur. Roma dünyasının çeşitli bölgelerindeki arkeolojik buluntularda ortaya çıkan bu nesneler, işlevlerini açıklayan kesin bir yazılı kayıt bulunmadığı için dikkat çekiyor.\n\nYapımında kullanılan bakır alaşımı ve ayrıntılı işçilik, bu nesnelerin özenle üretildiğini gösteriyor. Örneklerin farklı büyüklükte ve farklı delik çaplarına sahip olması, araştırmacıları bunların ölçümle ilişkili olabileceği gibi çeşitli açıklamalara yöneltiyor.\n\nBir ölçüm düzeneği, mum tutucu, takvim aracı veya başka bir gündelik eşya olabileceği öne sürülüyor. Arkeolojik bağlamlar bu ihtimallerden tek birini kesinleştirmediği için dodekahedronların hangi amaçla üretildiği hâlâ araştırılıyor.",
+      "kaynak": "https://www.english-heritage.org.uk/visit/places/corbridge-roman-town-hadrians-wall/dodecahedron-exhibition/"
+    }
+  ],
+  "Karanlık Enerji": [
+    {
+      "detay": "Gökbilimsel gözlemler evrenin genişlemesinin hızlandığını gösteriyor. Karanlık enerji bu hızlanmayı açıklamak için kullanılan kavramdır. Fiziksel doğasının ne olduğu ve zamanla nasıl değiştiği araştırılıyor.",
+      "kaynak": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/expand-our-knowledge-of-dark-energy/"
+    },
+    {
+      "detay": "Karanlık enerji, evrenin genişlemesinin neden yavaşlamak yerine hızlandığı sorusuyla ortaya çıkan fiziksel bir kavramdır. Uzak gök cisimlerine ilişkin ölçümler, uzaydaki genişlemenin zamanla hız kazandığını gösteriyor. Bilim dünyası bu gözlemi açıklamak için karanlık enerji adını verdiği bir bileşeni inceliyor.\n\nKaranlık madde ile karanlık enerji aynı şey değildir. Karanlık madde kütleçekimsel etkilerle ilişkilendirilirken karanlık enerji evrenin büyük ölçekli genişlemesini açıklamada kullanılır. Teleskoplar ve kozmolojik gözlemler, bu hızlanmanın geçmişte nasıl değiştiğini belirlemeye çalışır.\n\nKaranlık enerjinin sabit bir özellik mi yoksa zamanla değişen bir fiziksel etki mi olduğu araştırılıyor. Bu sorunun yanıtı, evrenin gelecekte nasıl gelişebileceğine ilişkin beklentilerimizi de değiştirebilir.",
+      "kaynak": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/expand-our-knowledge-of-dark-energy/"
+    }
+  ],
+  "Rongorongo Yazısı": [
+    {
+      "detay": "Rapa Nui'den kalan tabletlerde tekrarlanan oyma işaretler bulunuyor. İşaretlerin bir dili tam olarak temsil edip etmediği ve okunuşları araştırılıyor; genel kabul görmüş bir çözüm bulunmuyor.",
+      "kaynak": "https://iris.uniroma1.it/handle/11573/1696647"
+    },
+    {
+      "detay": "Rongorongo, Pasifik Okyanusu'ndaki Rapa Nui Adası'ndan (Paskalya Adası) günümüze ulaşan, ahşap nesnelere işlenmiş bir işaret sistemidir. Oyma işaretlerin nasıl okunacağı ve hangi bilgileri aktardığı bilinmiyor. Az sayıda eserin korunmuş olması, araştırmacıların karşılaştırma yapabileceği malzemeyi sınırlıyor.\n\n2024 yılında yayımlanan bir bilimsel çalışma, dört ahşap eserin yaşını ölçtü. Örneklerden birinin ahşabı 15. yüzyıla tarihlendirildi; diğerleri daha yakın dönemlere ait çıktı. Ancak ahşabın yaşını belirlemek, üzerindeki işaretlerin tam olarak ne zaman kazındığını kesinleştirmez.\n\nRongorongo'nun kökeni ve hangi bilgileri kaydetmek için kullanıldığı araştırılıyor. İşaretlerin bir dilin seslerini veya başka bir anlam sistemini nasıl temsil ettiği ve metinlerin nasıl okunması gerektiği henüz güvenilir biçimde açıklanmadı.",
+      "kaynak": "https://www.nature.com/articles/s41598-024-53063-7"
+    }
+  ],
+  "İndus Yazısı": [
+    {
+      "detay": "Arkeolojik mühürlerde bulunan kısa dizilerin hangi dili veya gösterim sistemini temsil ettiği kesin değil. İki dilli bir çözüm anahtarı bulunmadığından yorumları doğrulamak zor.",
+      "kaynak": "https://induscript.com/learn/indus-script"
+    },
+    {
+      "detay": "İndus Yazısı, Antik İndus uygarlığının mühürleri, tabletleri ve diğer arkeolojik nesneleri üzerinde bulunan işaret dizilerine verilen addır. Harappa ve Mohenjo-daro gibi yerleşimlerden çıkan eserlerde görülen bu işaretlerin anlamı uzun süredir araştırılıyor.\n\nYazılı örneklerin önemli bir bölümü oldukça kısadır. Bu durum, işaretlerin bir dil, ad, unvan ya da başka bir kayıt biçimi olup olmadığını ayırt etmeyi güçleştirir. Üstelik araştırmacıların çözümü bağımsız olarak sınayabileceği, anlamı bilinen iki dilli bir metin henüz bulunmamıştır.\n\nFarklı diller ve gösterim sistemleriyle ilgili yorumlar öne sürülse de bir okumanın kısa bir diziye uyması tek başına doğruluk kanıtı sayılmaz. Gizemin çözümü, daha uzun metinler veya mevcut yorumları bağımsız biçimde doğrulayabilecek yeni kanıtlar gerektiriyor.",
+      "kaynak": "https://induscript.com/learn/indus-script"
+    }
+  ],
+  "Fermi Paradoksu": [
+    {
+      "detay": "Gökbilimciler Güneş Sistemi dışında çok sayıda gezegen keşfetmiş olsa da Dünya dışı yaşam henüz doğrulanmadı. Fermi paradoksu, olası yaşamın yaygınlığı ile gözlemsel kanıt eksikliği arasındaki düşünsel soruyu ifade eder.",
+      "kaynak": "https://science.nasa.gov/exoplanets/search-for-life/"
+    },
+    {
+      "detay": "Fermi Paradoksu, evrendeki çok sayıdaki yıldız ve gezegene karşın neden başka teknolojik uygarlıklara ilişkin doğrulanmış bir kanıtla karşılaşmadığımızı sorgulayan düşünsel bir problemdir. Enrico Fermi ile ilişkilendirilen bu soru, Dünya dışı yaşam araştırmalarının merkezindeki belirsizliğe dikkat çeker.\n\nAstronomik çalışmalar Güneş Sistemi dışında çok sayıda gezegen bulunduğunu gösterdi. Bazı gezegenler yaşam için elverişli olabilecek koşulları araştırmaya değer kılıyor. Ancak bir gezegenin uygun özellikler taşıması, orada gerçekten yaşam bulunduğu anlamına gelmez.\n\nYaşamın seyrek ortaya çıkması, teknolojik uygarlıkların kısa süre yaşaması veya sinyallerin uzaklık nedeniyle tespit edilememesi gibi olasılıklar tartışılıyor. Hangisinin geçerli olduğu bilinmediğinden paradoksun kesin bir çözümü yok; araştırmalar gözlem ve doğrulanabilir kanıt üzerinden ilerliyor.",
+      "kaynak": "https://science.nasa.gov/exoplanets/search-for-life/"
+    }
+  ]
 }

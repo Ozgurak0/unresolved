@@ -1,7 +1,7 @@
 'use strict';
 const $ = (selector) => document.querySelector(selector);
 const api = '/api/icerikler';
-const images = new Set(['hero.webp','book.webp','space.webp','cosmos.webp','artifact.webp']);
+const images = new Set(['hero.webp','book.webp','space.webp','cosmos.webp','artifact.webp','phaistos.webp','mechanism.webp','ocean.webp','lightning.webp']);
 const imagePath = name => '/static/images/' + (images.has(name) ? name : 'hero.webp');
 const node = (tag, cls, text) => {
   const el = document.createElement(tag);
@@ -15,6 +15,7 @@ async function fetchJSON(url, options) {
   if (!response.ok) throw new Error(result.hata || 'İstek tamamlanamadı.');
   return result;
 }
+function readTime(record) { return Math.max(1, Math.ceil((record.detay || record.aciklama || "").trim().split(/\s+/).length / 150)); }
 function createCard(record) {
   const article = node('article', 'card');
   const media = node('a', 'card-image');
@@ -26,7 +27,8 @@ function createCard(record) {
   const status = node('span', 'status', record.durum);
   media.append(status);
   const body = node('div','card-body');
-  body.append(node('span','category',record.bilgi), node('h3','',record.baslik), node('p','',record.aciklama));
+  const label = node('div','card-meta'); label.append(node('span','category',record.bilgi),node('span','read-time',readTime(record)+' dk okuma'));
+  body.append(label, node('h3','',record.baslik), node('p','',record.aciklama));
   const link = node('a','text-link','Dosyayı incele ›'); link.href = media.href;
   link.setAttribute('aria-label', record.baslik + ' dosyasını incele'); body.append(link);
   article.append(media,body);
@@ -45,6 +47,17 @@ async function loadHome() {
     $('#category-count').textContent = new Set(list.map(x=>x.bilgi)).size;
     $('#featured-grid').replaceChildren(...list.slice(0,3).map(createCard));
     $('#home-status').hidden = true;
+    $('#new-grid').replaceChildren(...list.slice(-3).reverse().map(createCard));
+    const categories = [...new Set(list.map(x=>x.bilgi))].sort((a,b)=>a.localeCompare(b,'tr'));
+    const descriptions = {'Bilim':'Evrenin ve fiziğin açık soruları', 'Tarih ve arkeoloji':'Geçmişten kalan bilinmeyenler', 'Doğa':'Dünyanın sıra dışı olayları', 'Şifreler ve belgeler':'Okunamayan yazılar ve eski belgeler', 'Uzay':'Kozmosun cevapsız soruları'};
+    $('#category-grid').replaceChildren(...categories.map(name=>{
+      const link=node('a','category-tile'); link.href='/icerikler?kategori='+encodeURIComponent(name);
+      link.append(node('span','category-count',list.filter(x=>x.bilgi===name).length+' dosya'),node('h3','',name),node('p','',descriptions[name] || 'Bu kategorideki gizemleri keşfet'),node('span','text-link','Keşfet ›'));
+      return link;
+    }));
+    if(list.length) $('#random-mystery').addEventListener('click',event=>{
+      event.preventDefault(); window.location.href='/gizem/'+list[Math.floor(Math.random()*list.length)].id;
+    });
   } catch(error) { $('#home-status').textContent = 'Arşiv yüklenemedi: ' + error.message; }
 }
 async function loadArchive() {
@@ -64,6 +77,8 @@ async function loadArchive() {
     search.addEventListener('input', render);
     category.addEventListener('change', render);
     clear.addEventListener('click', () => {search.value=''; category.value=''; render(); search.focus();});
+    const selected = new URLSearchParams(location.search).get('kategori');
+    if (selected && [...category.options].some(o=>o.value===selected)) category.value=selected;
     render();
   } catch(error) {
     $('#result-count').textContent = 'Arşiv yüklenemedi';
@@ -97,7 +112,7 @@ async function loadDetail() {
   try {
     const record = await fetchJSON(api+'/'+$('.detail-page').dataset.record);
     const img = node('img','detail-image'); img.src=imagePath(record.gorsel); img.alt='Temsili gizem görseli';
-    const meta = node('div','detail-meta'); meta.append(node('span','category',record.bilgi),node('span','status static',record.durum));
+    const meta = node('div','detail-meta'); meta.append(node('span','category',record.bilgi),node('span','status static',record.durum),node('span','read-time',readTime(record)+' dk okuma'));
     const source = node('div','source-box');
     if (record.kaynak && /^https?:\/\//i.test(record.kaynak)) {
       const a=node('a','text-link','Kaynağı incele ›'); a.href=record.kaynak; a.target='_blank'; a.rel='noopener noreferrer'; source.append(a);
@@ -111,16 +126,26 @@ async function loadDetail() {
     summary.append(overview,figure);
     const article = node('article','detail-article');
     if (paragraphs.length > 1) {
-      article.append(node('h2','','Bilinenler ve araştırmalar'),node('p','detail-text',paragraphs[1]));
-      if (paragraphs.length > 2) {
-        article.append(node('h2','','Cevapsız sorular ve olasılıklar'));
-        paragraphs.slice(2).forEach(text=>article.append(node('p','detail-text',text)));
-      }
+      const headings = paragraphs.length === 5 ? ['Gizemin ortaya çıkışı','Bilinenler ve araştırmalar','Olası açıklamalar','Cevapsız sorular ve olasılıklar'] : ['Bilinenler ve araştırmalar','Cevapsız sorular ve olasılıklar'];
+      paragraphs.slice(1).forEach((text,i)=>{
+        if(headings[i]) article.append(node('h2','',headings[i]));
+        article.append(node('p','detail-text',text));
+      });
     }
     const reference = node('section','detail-reference');
-    reference.append(node('h2','','Kaynak ve ileri okuma'),source);
+    reference.append(node('h2','','Kaynak ve ileri okuma'),node('p','source-note','Türkçe inceleme yukarıda yer alır. Orijinal kaynak, doğrulama ve daha ileri araştırma için isteğe bağlıdır.'),source);
     target.replaceChildren(meta,node('h1','',record.baslik),node('p','intro',record.aciklama),summary,article,reference);
     document.title=record.baslik+' | UNRESOLVED';
+    try {
+      const list=await fetchJSON(api);
+      const others=list.filter(x=>x.id!==record.id);
+      const related=[...others.filter(x=>x.bilgi===record.bilgi),...others.filter(x=>x.bilgi!==record.bilgi)].slice(0,3);
+      if(related.length){
+        const section=node('section','related-section'), grid=node('div','cards');
+        section.append(node('h2','','Merakınız burada bitmesin'),node('p','related-intro','Sıradaki gizem dosyanızı keşfedin.'),grid);
+        grid.replaceChildren(...related.map(createCard)); target.append(section);
+      }
+    } catch (_) { /* Ana dosya, öneriler yüklenemese de okunabilir. */ }
   } catch(error) {target.textContent=error.message;}
 }
 if ($('#featured-grid')) loadHome();

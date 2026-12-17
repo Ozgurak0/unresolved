@@ -40,3 +40,10 @@ Ek görseller:
 - Amaç: Dış kaynağa gitmeden gizemi anlamak.
 - Yanıt: Sekiz başlangıç kaydına kapsamlı Türkçe özet, bilinenler ve açık sorular eklendi. Detay sayfasında özet ilk sırada, kaynak en sonda.
 - Karar: Kabul; içeriği site içinde okunabilir kılmak ve doğrulanmış kaynaklara yönlendirmeyi sürdürmek için yapıldı. Önceki veritabanı kayıtları, kullanıcı tarafından eklenen veya değiştirilen içerikleri silmeden güncellenir.
+
+## Arşiv ve keşif deneyimi genişletme (17.12.2026, ChatGPT)
+- Tam kullanıcı promptu: kardeş özeti uzun ayrıntılı tut okusunlar gidip de kaynağ agit deyip yabancı dil okuyamazlar
+- Tam kullanıcı promptu: ve veb sitemi daha güzel daha meraklı yap daha fazla şey ekle
+- Yanıt: 12 Türkçe inceleme (264–333 kelime), 4 yeni temsili görsel, okuma süresi, kategori kartları, son eklenenler, rastgele gizem ve ilgili dosya önerileri.
+- Karar: Yabancı dildeki orijinal kaynaklar yalnızca ileri okuma için tutuldu. Tarihsel/bilimsel bulgular ve henüz doğrulanmamış yorumlar ayrıldı; Bermuda Üçgeni bir efsane olarak etiketlendi. Test ve veritabanı geçişi güncellendi.
+- Yeni ImageGen görselleri: Phaistos Diski, Antikythera Mekanizması, fırtınalı okyanus, küresel yıldırım. Belgesel kanıt değil, temsili görseller olarak kullanıldı.
