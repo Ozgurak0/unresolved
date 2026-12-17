@@ -1,7 +1,7 @@
 'use strict';
 const $ = (selector) => document.querySelector(selector);
 const api = '/api/icerikler';
-const images = new Set(['hero.webp','book.webp','space.webp']);
+const images = new Set(['hero.webp','book.webp','space.webp','cosmos.webp','artifact.webp']);
 const imagePath = name => '/static/images/' + (images.has(name) ? name : 'hero.webp');
 const node = (tag, cls, text) => {
   const el = document.createElement(tag);
@@ -27,7 +27,7 @@ function createCard(record) {
   media.append(status);
   const body = node('div','card-body');
   body.append(node('span','category',record.bilgi), node('h3','',record.baslik), node('p','',record.aciklama));
-  const link = node('a','text-link','Dosyayı incele ↗'); link.href = media.href;
+  const link = node('a','text-link','Dosyayı incele ›'); link.href = media.href;
   link.setAttribute('aria-label', record.baslik + ' dosyasını incele'); body.append(link);
   article.append(media,body);
   return article;
@@ -100,7 +100,7 @@ async function loadDetail() {
     const meta = node('div','detail-meta'); meta.append(node('span','category',record.bilgi),node('span','status static',record.durum));
     const source = node('div','source-box');
     if (record.kaynak && /^https?:\/\//i.test(record.kaynak)) {
-      const a=node('a','text-link','Kaynağı incele ↗'); a.href=record.kaynak; a.target='_blank'; a.rel='noopener noreferrer'; source.append(a);
+      const a=node('a','text-link','Kaynağı incele ›'); a.href=record.kaynak; a.target='_blank'; a.rel='noopener noreferrer'; source.append(a);
     } else {source.append(node('p','','Bu kayıt için henüz kaynak eklenmedi.'));}
     target.replaceChildren(meta,node('h1','',record.baslik),node('p','intro',record.aciklama),img,
       node('p','image-note','Temsili görsel · Yapay zekâ ile üretildi'),node('h2','','Bilinenler ve açık sorular'),

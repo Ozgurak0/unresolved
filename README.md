@@ -46,7 +46,7 @@ SQLite dosyası repoya eklenmez. `seed.py` ilk kurulumda `data/site.db` oluştur
 - GET /api/icerikler/<id> — tek kayıt (200 veya 404)
 - POST /api/icerikler — JSON kayıt ekler (201; eksik/geçersiz alan 400).
 Örnek: `{"baslik":"Örnek gizem","aciklama":"Örnek açıklama","bilgi":"Bilim"}`. Diğer alanlar isteğe bağlıdır.
-Arama sayfası tüm kayıtları açılışta bir kez GET ile alır, yazarken sadece başlıkta Türkçe küçük harf dönüşümü ve trim ile filtreler. Kategori seçeneği ayrı bir ek filtredir.
+Arama sayfası tüm kayıtları açılışta bir kez GET ile alır, yazarken sadece başlıkta Türkçe küçük harf dönüşümü, noktalı/noktasız i eşitlemesi ve trim ile filtreler. Kategori seçeneği ayrı bir ek filtredir.
 
 ## Test
 `pip install playwright`, ardından `playwright install chromium` ve `python tests/test_browser.py`. Yerel Chromium varsa `CHROMIUM_PATH` ortam değişkeni verilebilir. Testler geçici bir SQLite veritabanı kullanır; gerçek verileri değiştirmez.

@@ -76,7 +76,7 @@ def create_app(test_config=None):
                 return jsonify(hata='Kaynak bağlantısı http veya https olmalıdır.'), 400
         except ValueError:
             return jsonify(hata='Geçersiz kaynak bağlantısı.'), 400
-        image = {'Uzay':'space.webp','Bilim':'space.webp','Şifreler ve belgeler':'book.webp'}.get(info,'hero.webp')
+        image = {'Uzay':'space.webp','Bilim':'cosmos.webp','Şifreler ve belgeler':'book.webp'}.get(info,'hero.webp')
         with connect() as conn:
             new = conn.execute('INSERT INTO icerik (baslik,aciklama,bilgi,durum,detay,kaynak,gorsel) VALUES (?,?,?,?,?,?,?)',
                                (title, desc, info, state, detail_text, source, image))
