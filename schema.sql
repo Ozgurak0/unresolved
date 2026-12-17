@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS icerik (
+ id INTEGER PRIMARY KEY AUTOINCREMENT,
+ baslik TEXT NOT NULL CHECK(length(trim(baslik)) > 0),
+ aciklama TEXT NOT NULL,
+ bilgi TEXT NOT NULL,
+ durum TEXT NOT NULL DEFAULT 'Araştırılıyor',
+ detay TEXT NOT NULL DEFAULT '',
+ kaynak TEXT NOT NULL DEFAULT '',
+ gorsel TEXT NOT NULL DEFAULT 'hero.webp',
+ olusturma TEXT DEFAULT CURRENT_TIMESTAMP
+);
