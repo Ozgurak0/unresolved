@@ -34,3 +34,9 @@ Ek görseller:
 - Cosmos: Stylized-concept: horizontal photoreal-esque editorial art for dark matter scientific mystery. Deep galaxy cluster in navy-black space, intense luminous blue and white gravitational lensing arcs around distant galaxies and faint gold stars; rich dark depth, dramatic but physically illustrative and not a scientific observation. No lettering, no text, no watermark.
 - Artifact: Historical-scene editorial illustration for a documentary history website, close museum-quality still life of an ancient Roman bronze dodecahedron, twelve pentagonal faces with circular holes and small knobs at each vertex, patinated green bronze on a rough dark stone table, dramatic side lighting and charcoal background. Representative reconstruction, no captions, no watermark, wide horizontal photograph-like framing.
 - Karar: Kart görselleri çeşitlendirildi; kaynak fotoğrafı sanılmaması için temsili oldukları açıklandı.
+
+## Detay sayfası geliştirme (17.12.2026, ChatGPT)
+- Tam kullanıcı promptu: dosyayı incele dedğiiğinde direk kaynağı incele butonu var orada en azından gizemi anlatan özet olmalı
+- Amaç: Dış kaynağa gitmeden gizemi anlamak.
+- Yanıt: Sekiz başlangıç kaydına kapsamlı Türkçe özet, bilinenler ve açık sorular eklendi. Detay sayfasında özet ilk sırada, kaynak en sonda.
+- Karar: Kabul; içeriği site içinde okunabilir kılmak ve doğrulanmış kaynaklara yönlendirmeyi sürdürmek için yapıldı. Önceki veritabanı kayıtları, kullanıcı tarafından eklenen veya değiştirilen içerikleri silmeden güncellenir.

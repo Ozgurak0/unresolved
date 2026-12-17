@@ -102,9 +102,24 @@ async function loadDetail() {
     if (record.kaynak && /^https?:\/\//i.test(record.kaynak)) {
       const a=node('a','text-link','Kaynağı incele ›'); a.href=record.kaynak; a.target='_blank'; a.rel='noopener noreferrer'; source.append(a);
     } else {source.append(node('p','','Bu kayıt için henüz kaynak eklenmedi.'));}
-    target.replaceChildren(meta,node('h1','',record.baslik),node('p','intro',record.aciklama),img,
-      node('p','image-note','Temsili görsel · Yapay zekâ ile üretildi'),node('h2','','Bilinenler ve açık sorular'),
-      node('p','detail-text',record.detay||'Henüz ayrıntı eklenmedi.'),node('h2','','Kaynak'),source);
+    const paragraphs = (record.detay || '').split(/\n\s*\n/).map(text => text.trim()).filter(Boolean);
+    const overview = node('section','detail-summary');
+    overview.append(node('h2','','Gizemin özeti'), node('p','detail-text',paragraphs[0] || record.aciklama));
+    const figure = node('figure','detail-figure');
+    figure.append(img,node('figcaption','image-note','Temsili görsel · Yapay zekâ ile üretildi'));
+    const summary = node('div','detail-summary-grid');
+    summary.append(overview,figure);
+    const article = node('article','detail-article');
+    if (paragraphs.length > 1) {
+      article.append(node('h2','','Bilinenler ve araştırmalar'),node('p','detail-text',paragraphs[1]));
+      if (paragraphs.length > 2) {
+        article.append(node('h2','','Cevapsız sorular ve olasılıklar'));
+        paragraphs.slice(2).forEach(text=>article.append(node('p','detail-text',text)));
+      }
+    }
+    const reference = node('section','detail-reference');
+    reference.append(node('h2','','Kaynak ve ileri okuma'),source);
+    target.replaceChildren(meta,node('h1','',record.baslik),node('p','intro',record.aciklama),summary,article,reference);
     document.title=record.baslik+' | UNRESOLVED';
   } catch(error) {target.textContent=error.message;}
 }

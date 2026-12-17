@@ -56,3 +56,6 @@ Her başlangıç kaydı kendi kaynak bağlantısını taşır. Yale Beinecke Lib
 
 ## Sınırlamalar
 Öğrenci projesi olarak giriş/üyelik ve moderasyon içermez; internete açık gerçek bir hizmete dönüştürmeden önce yetkilendirme, spam koruması, kaynak editörlüğü ve dağıtım güvenliği eklenmelidir. Flask geliştirme sunucusu üretim amaçlı değildir.
+
+### Gizem detayları
+Her başlangıç kaydı kendi özetini, bilinenleri ve cevapsız soruları içerir. Kaynak bağlantısı açıklamalardan sonra yer alır. Özetler SQLite'tan API ile yüklenir. Eski başlangıç kayıtları ilk açılışta `data/legacy_details.json` ile güvenli biçimde güncellenir; kullanıcı eklemeleri ve değiştirilmiş metinler korunur. Rongorongo için kaynak: https://www.nature.com/articles/s41598-024-53063-7

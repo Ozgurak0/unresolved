@@ -12,6 +12,7 @@
 | T7 | Derin Deniz Test Kaydı | Yenilemeden sonra 9 kayıt | Yeni kart bulunuyor | Geçti | 04a-ekle-formu.png, 04b-kaydedilen-kart.png |
 | T8 | Sunucu durduruldu ve yeni sunucu açıldı | 9 kayıt korunur | 9 kayıt SQLite üzerinden geldi | Geçti | — |
 | T9 | Boş başlık (UI ve API) | Hata; API 400; kayıt artmaz | Hata gösterildi, API 400, kayıt sayısı 9 | Geçti | — |
+| Ek test | 8 gizem detayı, 390 px mobil | Her gizemde özet, iki açıklama ve en altta kaynak; mobil taşma yok | 8/8 detay ve mobil kontrol başarılı | Geçti | 06-gizem-detayi.png |
 
 Ana sayfa ekran görüntüsü: screenshots/01-ana-sayfa.png.
 Test ortamında öğrenci verileri değiştirilmemiştir.

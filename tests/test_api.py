@@ -1,5 +1,5 @@
 """Flask test istemcisi ile kalıcılık, API ve sayfa rotaları."""
-import sys,tempfile,unittest
+import sys,tempfile,unittest,sqlite3,json
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from app import create_app
@@ -28,5 +28,18 @@ class ApiTests(unittest.TestCase):
   for data in ({},{'baslik':'  ','aciklama':'Deneme','bilgi':'Bilim'},{'baslik':'x','aciklama':'y','bilgi':'z','kaynak':'javascript:alert(1)'}):
    self.assertEqual(self.client.post('/api/icerikler',json=data).status_code,400)
   self.assertEqual(len(self.client.get('/api/icerikler').json),8)
+ def test_expanded_detail_migration(self):
+  old=json.loads((Path(__file__).resolve().parents[1]/'data/legacy_details.json').read_text(encoding='utf-8'))
+  legacy=old['Voynich El Yazması']
+  with sqlite3.connect(self.db) as conn:
+   conn.execute('UPDATE icerik SET detay=?,kaynak=? WHERE id=1',(legacy['detay'],legacy['kaynak']))
+   conn.execute('UPDATE icerik SET detay=? WHERE id=2',('Kullanıcı tarafından düzenlenen içerik',))
+  self.client.post('/api/icerikler',json={'baslik':'Kullanıcı kaydı','aciklama':'Örnek açıklama','bilgi':'Bilim','detay':'Kendi açıklamam'})
+  fresh=create_app({'DATABASE':str(self.db),'TESTING':True}).test_client()
+  rows=fresh.get('/api/icerikler').json
+  self.assertEqual(len(rows),9)
+  self.assertEqual(len(rows[0]['detay'].split('\n\n')),3)
+  self.assertEqual(rows[1]['detay'],'Kullanıcı tarafından düzenlenen içerik')
+  self.assertEqual(rows[8]['detay'],'Kendi açıklamam')
  def test_not_found(self): self.assertEqual(self.client.get('/api/icerikler/999').status_code,404)
 if __name__=='__main__': unittest.main(verbosity=2)

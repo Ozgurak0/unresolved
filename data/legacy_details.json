@@ -1,0 +1,34 @@
+{
+  "Voynich El Yazması": {
+    "detay": "Yale Üniversitesi koleksiyonunda korunan el yazmasının yazarı ve metninin anlamı bilinmiyor. Bitkiler, gök olayları ve çeşitli figürler resmedilmiş. Metnin şifreli bir dil mi, başka bir gösterim mi olduğu kesinleşmedi.",
+    "kaynak": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
+  },
+  "Wow! Sinyali": {
+    "detay": "1977'de kaydedilen dar bantlı radyo sinyali sonraki gözlemlerde tekrar doğrulanmadı. Kaynağı bilinmiyor; dünya dışı yaşamın kanıtı olarak yorumlanamaz. Doğal etkenler ve insan kaynaklı parazit olasılıkları araştırılıyor.",
+    "kaynak": "https://www.seti.org/research/seti-101/the-wow-signal"
+  },
+  "Karanlık Madde": {
+    "detay": "Galaksilerin hareketleri ve kütleçekimsel merceklenme gözlemleri görünür maddeden fazlasının bulunduğuna işaret ediyor. Karanlık maddenin hangi parçacıklardan oluştuğu henüz bilinmiyor.",
+    "kaynak": "https://science.nasa.gov/dark-matter/"
+  },
+  "Roma Dodekahedronları": {
+    "detay": "Bakır alaşımından üretilen bu nesnelerin her yüzünde delikler ve köşelerinde çıkıntılar vardır. Ölçüm aleti veya başka amaçlarla kullanılmış olabilecekleri düşünülse de buluntular kesin bir işlev ortaya koymuyor.",
+    "kaynak": "https://www.english-heritage.org.uk/visit/places/corbridge-roman-town-hadrians-wall/dodecahedron-exhibition/"
+  },
+  "Karanlık Enerji": {
+    "detay": "Gökbilimsel gözlemler evrenin genişlemesinin hızlandığını gösteriyor. Karanlık enerji bu hızlanmayı açıklamak için kullanılan kavramdır. Fiziksel doğasının ne olduğu ve zamanla nasıl değiştiği araştırılıyor.",
+    "kaynak": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/expand-our-knowledge-of-dark-energy/"
+  },
+  "Rongorongo Yazısı": {
+    "detay": "Rapa Nui'den kalan tabletlerde tekrarlanan oyma işaretler bulunuyor. İşaretlerin bir dili tam olarak temsil edip etmediği ve okunuşları araştırılıyor; genel kabul görmüş bir çözüm bulunmuyor.",
+    "kaynak": "https://iris.uniroma1.it/handle/11573/1696647"
+  },
+  "İndus Yazısı": {
+    "detay": "Arkeolojik mühürlerde bulunan kısa dizilerin hangi dili veya gösterim sistemini temsil ettiği kesin değil. İki dilli bir çözüm anahtarı bulunmadığından yorumları doğrulamak zor.",
+    "kaynak": "https://induscript.com/learn/indus-script"
+  },
+  "Fermi Paradoksu": {
+    "detay": "Gökbilimciler Güneş Sistemi dışında çok sayıda gezegen keşfetmiş olsa da Dünya dışı yaşam henüz doğrulanmadı. Fermi paradoksu, olası yaşamın yaygınlığı ile gözlemsel kanıt eksikliği arasındaki düşünsel soruyu ifade eder.",
+    "kaynak": "https://science.nasa.gov/exoplanets/search-for-life/"
+  }
+}

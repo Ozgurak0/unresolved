@@ -3,3 +3,15 @@
 @media(max-width:900px){.wrap{width:calc(100% - 48px)}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.form-page{grid-template-columns:1fr;gap:24px}.about-cols{grid-template-columns:1fr}.hero{min-height:580px}nav{gap:17px}}
 @media(max-width:560px){.wrap{width:calc(100% - 32px)}.nav{flex-direction:column;align-items:flex-start;gap:8px;padding-block:16px}.brand{font-size:18px}nav{width:100%;justify-content:space-between;gap:6px}nav a{font-size:13px}.hero{min-height:620px;background-position:65% center}.hero-content{padding-block:35px 60px}.hero h1{font-size:3.45rem}.hero p{font-size:16px}.hero-stats{gap:13px}.hero-stats div{padding-left:9px}.hero-stats small{font-size:10px}.hero-caption{right:10px}.section{padding-block:34px}.cards{grid-template-columns:1fr}.section-top{align-items:start;flex-direction:column;gap:12px}.about-strip{padding:22px;align-items:start;flex-direction:column}.footer-inner{align-items:start;flex-direction:column}.filters{grid-template-columns:1fr;padding:16px;gap:14px}.archive-meta{flex-wrap:wrap}.form-panel{padding:18px}.form-two{grid-template-columns:1fr}.about-image{height:230px}.detail-page h1{font-size:3rem}.detail-image{aspect-ratio:1.5}.intro{font-size:16px}.hero-stats strong{font-size:26px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Article details: the explanation is visible alongside the illustration, before any external source. */
+.detail-page{max-width:1100px}
+.detail-summary-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:start;margin-top:24px}
+.detail-summary{border-left:2px solid var(--gold);padding-left:23px}
+.detail-summary h2,.detail-article h2,.detail-reference h2{font-size:clamp(1.55rem,3vw,2.15rem);letter-spacing:-.02em}
+.detail-summary .detail-text{margin-bottom:0}
+.detail-figure{margin:0}.detail-figure .detail-image{aspect-ratio:4/3;max-height:350px}
+.detail-article{max-width:790px;margin-top:32px}.detail-article:empty{display:none}
+.detail-text{font-size:1.04rem;line-height:1.85}
+.detail-reference{max-width:790px;margin-top:26px}.detail-reference .source-box{background:var(--panel)}
+@media(max-width:730px){.detail-summary-grid{grid-template-columns:1fr;gap:22px}.detail-summary{padding-left:15px}.detail-article{margin-top:18px}.detail-figure .detail-image{max-height:280px}}
